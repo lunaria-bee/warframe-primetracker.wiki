@@ -18,11 +18,11 @@ Once a particular feature is working, that branch is merged into the branch for 
 
 ## Hierarchical Workflow
 The combination of this naming scheme and merginig policy creates a hierarchy of branches, like so:
-- dev
-  - db
+- [`dev`](#dev)
+  - [`db`](#db)
     - (db features)
-  - kivy
-    - kivy-spincounter
+  - [`kivy`](#kivy)
+    - `kivy-spincounter`
     - (other kivy features)
 
 Each layer of the hierarchy serves as a "hub" for developing projects and features further down the hierarchy. To add new features to the project, merges always flow up the hierarchy. To update a branch with work from another project or feature, merges always flow down the hierarchy.
