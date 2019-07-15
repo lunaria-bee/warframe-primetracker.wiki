@@ -14,7 +14,7 @@ Because of these two factors, this branch may be deleted at some point in the ne
 Code for the database components of the app.
 
 ## kivy
-Code specific to the Kivy version of the UI. This will probably become dev at some point.
+Code specific to the Kivy version of the UI. This will probably become `dev` at some point.
 
 ### kivy-*
 Branches for developing individual features of the Kivy UI.
