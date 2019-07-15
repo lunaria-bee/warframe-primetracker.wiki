@@ -1,1 +1,1 @@
-Welcome to the warframe-primetracker wiki! For now, this wiki consists only of a [brief description of the branch structure](./Branch-Structure) of the project. More information (about releases, requirements, installation, etc.) will be added as necessary.
+Welcome to the warframe-primetracker wiki! A fair amount of general information about my development practices for this project can be found in [Branch Structure and Workflow](./Branch-Structure-and-Workflow). More information (about releases, requirements, installation, etc.) will be added as necessary.
