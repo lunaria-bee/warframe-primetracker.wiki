@@ -1,4 +1,7 @@
-## dev (forthcoming)
+## dev
+
+Forthcoming.
+
 This will eventually be the branch for the current development release, as soon as applicable.
 
 ## core
